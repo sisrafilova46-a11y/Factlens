@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FactLens</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="sidepanel.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <div>
+            <h1>FactLens</h1>
+            <p class="subtitle">A clearer look at what you read</p>
+          </div>
+        </div>
+        <label class="demo-toggle" for="demo-mode">
+          <span>Demo Mode</span>
+          <input id="demo-mode" type="checkbox" aria-label="Enable Demo Mode">
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </header>
+
+      <section class="intro" aria-labelledby="scan-heading">
+        <h2 id="scan-heading">Check this page</h2>
+        <p>Find factual claims and review the evidence behind them.</p>
+        <button id="scan-button" class="scan-button" type="button">
+          <span aria-hidden="true">⌕</span>
+          <span>Scan Page</span>
+        </button>
+        <p id="status" class="status" role="status" aria-live="polite">
+          Ready when you are.
+        </p>
+      </section>
+
+      <section id="results" class="results" aria-label="Fact check results"></section>
+      <footer class="footer">AI-assisted analysis can be wrong. Check the sources.</footer>
+    </main>
+  </body>
+</html>

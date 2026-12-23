@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "FactLens",
+  "version": "0.1.0",
+  "description": "Check factual claims on the page with source-backed analysis.",
+  "permissions": ["activeTab", "sidePanel", "scripting", "storage"],
+  "host_permissions": ["https://*.vercel.app/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open FactLens"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
